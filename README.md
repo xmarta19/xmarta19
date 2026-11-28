@@ -79,7 +79,7 @@ Atualmente à procura de um **estágio curricular** em desenvolvimento de softwa
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [Rede de Campus](https://github.com/UMAIA-Projects/PBL-Redes-Seguranca-de-Redes) | Rede de um campus com dois edifícios e data center, com VLANs, PVLANs, STP, LACP, NAT, ACLs e Port Security | GNS3, Cisco IOS |
-| SmartLamp *(em desenvolvimento)* | Candeeiro inteligente com sensores de temperatura e qualidade do ar, display LCD e controlo por app Android via Bluetooth | Arduino, Android |
+| [SmartLamp](https://github.com/xmarta19/SmartLamp) | Smart object que liga a luz por presença, ajusta o brilho à luz ambiente, alerta para frio e ar mau num ecrã LCD e é controlado pelo telemóvel por Bluetooth | Arduino, C++, Bluetooth |
 
 <p align="center">
   <a href="https://github.com/UMAIA-Projects">

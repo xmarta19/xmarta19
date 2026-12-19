@@ -32,12 +32,13 @@ Atualmente à procura de um **estágio curricular** em desenvolvimento de softwa
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,py,js,ts,kotlin,dart,html,css" />
   <br><br>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,flutter,mysql,postgres,supabase,docker,nginx" />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,flutter,mysql,postgres,supabase,firebase,docker,nginx" />
   <br><br>
   <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea,androidstudio" />
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white" />
   <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white" />
   <img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" />
@@ -57,6 +58,7 @@ Atualmente à procura de um **estágio curricular** em desenvolvimento de softwa
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
+| [Caderneta Digital](https://github.com/xmarta19/CadernetaDigital) | Aplicação Android e painel web para escolas de condução, com marcação de aulas e exames, progresso do aluno, registo de aulas sem rede e quatro perfis de acesso | Kotlin, Jetpack Compose, Room, Firebase, JavaScript |
 | [Saúde Prime++](https://github.com/UMAIA-Projects/Saude-Prime) | Aplicação de gestão clínica com marcação de consultas, fila virtual, documentos clínicos e quatro perfis de acesso | Flutter, Supabase, PostgreSQL |
 | [Food Delivery Project](https://github.com/inf25dw1g13/FoodDeliveryProject) | Plataforma de entregas com API REST, back-office, base de dados replicada com failover automático, auditoria por triggers e testes ACID | LoopBack 4, React, MariaDB, MaxScale, Docker |
 | [Food Delivery API](https://github.com/inf25dw1g13/FoodDeliveryAPI) | API REST com abordagem design-first, especificação OpenAPI e validação automática de pedidos | Node.js, Express, OpenAPI, Docker |

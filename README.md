@@ -79,7 +79,7 @@ Atualmente à procura de um **estágio curricular** em desenvolvimento de softwa
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [Rede de Campus](https://github.com/UMAIA-Projects/PBL-Redes-Seguranca-de-Redes) | Rede de um campus com dois edifícios e data center, com VLANs, PVLANs, STP, LACP, NAT, ACLs e Port Security | GNS3, Cisco IOS |
-| [SmartLamp](https://github.com/xmarta19/SmartLamp) | Smart object que liga a luz por presença, ajusta o brilho à luz ambiente, alerta para frio e ar mau num ecrã LCD e é controlado pelo telemóvel por Bluetooth | Arduino, C++, Bluetooth |
+| [SmartLamp](https://github.com/xmarta19/SmartLamp) | Smart object com ESP32 ligado ao Azure IoT Hub que acende por presença, ajusta o brilho à luz ambiente e alerta para frio e ar mau, com API em Azure Functions e app Android com o estado em tempo real | ESP32, C++, Azure IoT Hub, Azure Functions, Kotlin |
 
 <p align="center">
   <a href="https://github.com/UMAIA-Projects">
